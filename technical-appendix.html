@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>STEPS Technical Appendix and User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #111827;
+      background-color: #F3F4F6;
+      margin: 0;
+      padding: 0;
+    }
+    .page {
+      max-width: 960px;
+      margin: 24px auto 40px auto;
+      background: #FFFFFF;
+      padding: 32px 28px;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+    }
+    h1, h2, h3 {
+      color: #0B3B78;
+      margin-top: 1.2em;
+      margin-bottom: 0.4em;
+    }
+    h1 {
+      font-size: 26px;
+      margin-top: 0;
+    }
+    h2 { font-size: 20px; }
+    h3 { font-size: 17px; }
+    p { margin: 0.4em 0 0.7em 0; }
+    ul {
+      margin: 0.3em 0 0.8em 1.4em;
+      padding: 0;
+    }
+    li { margin-bottom: 0.35em; }
+    .callout {
+      border-left: 4px solid #1D4F91;
+      background: #EFF6FF;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin: 12px 0 18px 0;
+    }
+    .example-box {
+      border-radius: 10px;
+      border: 1px solid #CBD5F5;
+      background: #F9FAFF;
+      padding: 10px 12px;
+      margin: 10px 0 16px 0;
+      font-size: 14px;
+    }
+    .example-title {
+      font-weight: 600;
+      color: #0B3B78;
+      margin-bottom: 4px;
+    }
+    .step-list {
+      margin: 0.3em 0 0.8em 1.4em;
+    }
+    .step-list li {
+      margin-bottom: 0.35em;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 13px;
+      background: #F3F4F6;
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #E5E7EB;
+      padding: 6px 8px;
+      text-align: left;
+    }
+    th {
+      background: #F3F4F6;
+      font-weight: 600;
+    }
+    .small {
+      font-size: 13px;
+      color: #4B5563;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <h1>STEPS decision aid – Plain-language guide for FETP users</h1>
+  <p>
+    This guide explains, in simple language, how to use each tab in the STEPS decision aid.
+    It is written for FETP leaders, programme managers and partners who may not work with
+    economic models every day, but who need to understand what the tool is doing and how
+    to use the results in planning discussions.
+  </p>
+
+  <div class="callout">
+    <strong>Big picture: What STEPS does</strong>
+    <p class="small">
+      STEPS helps you compare different ways of scaling up field epidemiology training in India.
+      You describe possible training configurations (for example, how many Intermediate and
+      Advanced cohorts, how big they are, and how they are delivered). STEPS then combines
+      these inputs with simple economic and epidemiological assumptions to estimate:
+      total graduates, programme costs, epidemiological benefits and benefit–cost ratios.
+    </p>
+  </div>
+
+  <h2>1. Settings tab – National assumptions and currency</h2>
+  <p>
+    The Settings tab is where you specify country-level assumptions that apply to all scenarios.
+    These settings provide the overall frame for costs and benefits.
+  </p>
+
+  <ul>
+    <li><strong>Planning horizon:</strong> Number of years over which cohorts are planned and evaluated.</li>
+    <li><strong>Discount rate:</strong> Used to convert future costs and benefits into today’s value.</li>
+    <li><strong>Outbreak value and non-outbreak value:</strong> The approximate rupee value of an outbreak response and of other field epidemiology work per graduate per year.</li>
+    <li><strong>Currency settings:</strong> Whether to view results in INR or USD (conversion uses a fixed rate).</li>
+  </ul>
+
+  <div class="example-box">
+    <div class="example-title">Worked example – Updating Settings</div>
+    <p>
+      Suppose you want to look at a 7-year plan with a 5% discount rate. On the Settings tab:
+    </p>
+    <ol class="step-list">
+      <li>Set the planning horizon to <strong>7 years</strong>.</li>
+      <li>Set the discount rate to <strong>5%</strong>.</li>
+      <li>Leave the default values for outbreak value and non-outbreak value if you are unsure; you can adjust later.</li>
+      <li>Click the button to apply the settings. Downstream tabs will automatically pick up the new assumptions.</li>
+    </ol>
+  </div>
+
+  <h2>2. Configuration tab – Describing one scenario</h2>
+  <p>
+    The Configuration tab is where you describe one possible training scenario in detail. You tell
+    STEPS which tier you are planning to scale (Frontline, Intermediate or Advanced), how many
+    cohorts you will run, how large they will be, and how you will support trainees.
+  </p>
+
+  <ul>
+    <li><strong>Tier:</strong> Choose <em>Intermediate</em> or <em>Advanced</em> when you are planning scale-up towards the 6,500 Intermediate/Advanced benchmark.</li>
+    <li><strong>Cohorts and trainees:</strong> Number of cohorts over the planning horizon and typical cohort size.</li>
+    <li><strong>Career incentive:</strong> Whether completion leads to a certificate, university qualification or clear career pathway.</li>
+    <li><strong>Mentorship intensity:</strong> Low, medium or high level of mentor input per trainee.</li>
+    <li><strong>Delivery mode:</strong> Face-to-face, blended or mostly online, as used in your FETP.</li>
+    <li><strong>Expected response time:</strong> Approximate number of days within which graduates are expected to respond to outbreaks (7, 15 or 30 days).</li>
+  </ul>
+
+  <div class="example-box">
+    <div class="example-title">Worked example – Configuring a single scenario</div>
+    <p>You might configure the following Intermediate pathway:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Field</th>
+          <th>Example value</th>
+          <th>Interpretation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tier</td>
+          <td>Intermediate</td>
+          <td>Two-year FETP-Intermediate-style programme.</td>
+        </tr>
+        <tr>
+          <td>Cohorts</td>
+          <td>6</td>
+          <td>One Intermediate cohort each year for six years.</td>
+        </tr>
+        <tr>
+          <td>Trainees per cohort</td>
+          <td>25</td>
+          <td>25 trainees per cohort; total of 150 trainees over six years.</td>
+        </tr>
+        <tr>
+          <td>Career incentive</td>
+          <td>Career pathway</td>
+          <td>Signals that successful trainees gain a recognised career benefit.</td>
+        </tr>
+        <tr>
+          <td>Mentorship intensity</td>
+          <td>High</td>
+          <td>More intensive mentoring, supporting better completion and deployment.</td>
+        </tr>
+        <tr>
+          <td>Delivery mode</td>
+          <td>Blended</td>
+          <td>Mix of online and in-person training.</td>
+        </tr>
+        <tr>
+          <td>Expected response time</td>
+          <td>15 days</td>
+          <td>On average, graduates are expected to respond within 15 days.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      After filling these fields, click <strong>Apply configuration and show results</strong>.
+      This computes a scenario and updates the Results, Costing and National simulation tabs.
+    </p>
+  </div>
+
+  <h2>3. Results and costing tabs – What one scenario delivers</h2>
+  <p>
+    After applying a configuration, the Results and Costing sections summarise what this scenario
+    delivers in terms of graduates, costs and benefits.
+  </p>
+  <ul>
+    <li><strong>Total graduates:</strong> The number of graduates over all cohorts in the scenario.</li>
+    <li><strong>Programme cost:</strong> Direct programme costs plus any mentor and opportunity costs.</li>
+    <li><strong>Epidemiological benefits:</strong> Indicative value of outbreak responses and non-outbreak work.</li>
+    <li><strong>Benefit–cost ratio (BCR):</strong> Epidemiological benefits divided by programme costs.</li>
+  </ul>
+
+  <h2>4. Planner tab – Building multi-tier pathways and baselines</h2>
+  <p>
+    The Planner tab lets you move from single scenarios to a complete national pathway. You can:
+  </p>
+  <ul>
+    <li>Set a <strong>baseline configuration</strong> for each tier (Frontline, Intermediate, Advanced).</li>
+    <li>Specify baseline values for career incentives, mentorship intensity, delivery mode and expected response time.</li>
+    <li>Generate <strong>Pathways A, B and C</strong> which combine tiers into coherent scale-up options.</li>
+  </ul>
+
+  <div class="example-box">
+    <div class="example-title">Worked example – Using the Planner</div>
+    <ol class="step-list">
+      <li>In the baseline panel, enter your current or “business as usual” configuration for Intermediate and Advanced.</li>
+      <li>Click <strong>Save baseline</strong> so that these values are stored and can be compared to new pathways.</li>
+      <li>Use the controls to copy baseline settings into the current configuration or vice versa when testing variants.</li>
+      <li>Click <strong>Generate pathways</strong> to create three candidate pathways (A, B, C) which differ in ambition and cost.</li>
+      <li>Pathways can then be saved as scenarios and compared in the Saved scenarios and National simulation tabs.</li>
+    </ol>
+  </div>
+
+  <h2>5. National simulation tab – Baseline versus scenario</h2>
+  <p>
+    The National simulation tab answers the question: “What happens nationally if we move from our
+    current baseline to the scenario or portfolio of scenarios we have configured?”
+  </p>
+  <p>
+    The <strong>Baseline vs scenario (incremental appraisal)</strong> panel shows, side by side:
+  </p>
+  <ul>
+    <li>Baseline graduates vs scenario graduates, split into Intermediate, Advanced and combined.</li>
+    <li>Baseline vs scenario costs, benefits and net benefits.</li>
+    <li>The incremental benefit–cost ratio comparing the scenario (or cumulative portfolio) with the baseline.</li>
+  </ul>
+
+  <div class="example-box">
+    <div class="example-title">Worked example – Interpreting incremental appraisal</div>
+    <p>
+      Suppose the baseline has 1,200 Intermediate and 600 Advanced graduates over the horizon,
+      while your cumulative scenarios add another 900 Intermediate and 500 Advanced graduates.
+      The incremental panel will report:
+    </p>
+    <ul>
+      <li>Baseline Intermediate graduates: 1,200; Scenario Intermediate graduates: 2,100; Increment: 900.</li>
+      <li>Baseline Advanced graduates: 600; Scenario Advanced graduates: 1,100; Increment: 500.</li>
+      <li>Combined Intermediate + Advanced graduates and the corresponding cost, benefit and BCR changes.</li>
+    </ul>
+    <p>
+      This makes it easy to see whether your planned pathway closes the gap towards roughly
+      6,500 Intermediate/Advanced graduates nationally by 2030.
+    </p>
+  </div>
+
+  <h2>6. Saved scenarios tab – Comparing and exporting options</h2>
+  <p>
+    The Saved scenarios tab is your comparison and export workspace. Every time you save a scenario
+    or pathway, STEPS stores the configuration, key results and planner-related parameters.
+  </p>
+  <ul>
+    <li>Use the checkboxes to <strong>shortlist</strong> or <strong>pin</strong> scenarios.</li>
+    <li>Review columns for tier, career incentive, mentorship intensity, delivery mode, response time and endorsement.</li>
+    <li>Use the <strong>Top 5</strong> exports to download ranked scenario summaries to Excel or PDF.</li>
+  </ul>
+
+  <h2>7. Downloads and policy briefs</h2>
+  <p>
+    STEPS provides several download options:
+  </p>
+  <ul>
+    <li><strong>Excel exports:</strong> Scenario tables for further analysis.</li>
+    <li><strong>Top 5 mini PDFs:</strong> Compact, two-page summaries of leading options.</li>
+    <li><strong>Policy brief PDF:</strong> A ready-to-print PDF brief for shortlisted scenarios.</li>
+    <li><strong>Word policy brief:</strong> An editable Word document that you can adapt to your ministry’s format.</li>
+  </ul>
+
+  <div class="example-box">
+    <div class="example-title">Worked example – Preparing for a briefing</div>
+    <ol class="step-list">
+      <li>Configure and save several promising pathways (for example Pathways A, B and C from the Planner).</li>
+      <li>On the Saved scenarios tab, shortlist your preferred options and check that planner fields are correct.</li>
+      <li>Generate a <strong>Top 5</strong> PDF or Excel export for internal discussion.</li>
+      <li>Use the <strong>Word policy brief</strong> download to create an editable document for senior officials.</li>
+      <li>Optionally, copy the Copilot prompt and scenario JSON into an AI assistant to draft a 3–5 page narrative brief.</li>
+    </ol>
+  </div>
+
+  <h2>8. Copilot tab – Generating narrative support</h2>
+  <p>
+    The Copilot tab provides ready-made prompts that combine scenario JSON with interpretive guidance.
+    These prompts are designed to help you generate narrative explanations of your chosen pathways,
+    including phased implementation and the trajectory to 2030.
+  </p>
+  <p>
+    When you update scenarios or pathways, the Copilot prompt is refreshed so that it always matches
+    the current cumulative scenario and baseline assumptions.
+  </p>
+
+  <h2>9. Good practice when using STEPS</h2>
+  <ul>
+    <li>Always check that Settings match the country context before interpreting results.</li>
+    <li>Use baseline configurations that reflect realistic capacity, not an idealised plan.</li>
+    <li>Treat epidemiological benefits as indicative, not precise forecasts.</li>
+    <li>Use multiple scenarios to test how sensitive results are to key assumptions.</li>
+    <li>Document any external assumptions you apply when using STEPS outputs in official reports.</li>
+  </ul>
+
+  <p class="small">
+    This guide evolves as the STEPS tool is refined. Feedback from FETP users and partners is welcome
+    and can be incorporated in future updates of the interface and this appendix.
+  </p>
+</div>
+</body>
+</html>
